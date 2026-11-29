@@ -1,0 +1,5 @@
+scenario,image_index,class,probability,ground_truth,prediction
+True Positive,1058,Infiltration,0.5034830570220947,1,1
+False Positive,8669,Cardiomegaly,0.6235204339027405,0,1
+False Negative,7521,Mass,0.4527478516101837,1,0
+Multi-label,4826,Effusion,0.6570489406585693,1,1

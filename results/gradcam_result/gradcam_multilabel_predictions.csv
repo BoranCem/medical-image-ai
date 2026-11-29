@@ -1,0 +1,4 @@
+image_index,class,ground_truth,probability,prediction
+4826,Atelectasis,1,0.5337554216384888,1
+4826,Cardiomegaly,1,0.4814154803752899,0
+4826,Effusion,1,0.6570489406585693,1
