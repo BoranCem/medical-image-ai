@@ -69,8 +69,8 @@ medical-image-ai/
 ├── README.md
 ├── .gitignore
 ├── models/
-│   ├── best_model.pth                 # local checkpoint; not tracked by Git
-│   └── pneumonia_cnn_weighted.pth     # local checkpoint; not tracked by Git
+│   ├── best_model.pth                 # ChestMNIST ResNet18 weights
+│   └── pneumonia_cnn_weighted.pth     # PneumoniaMNIST CNN weights
 ├── notebooks/
 │   ├── MultiLabel_Chest_XRay.ipynb
 │   ├── ResNet18_6Class_Experiment.ipynb
@@ -134,17 +134,14 @@ pip install -r requirements.txt
 
 For PyTorch installation options that match your operating system and hardware, see the [official PyTorch installation guide](https://pytorch.org/get-started/locally/).
 
-### 4. Add the model checkpoints
+### 4. Model checkpoints
 
-Place the trained checkpoint files in the `models/` directory using these exact filenames:
+The trained model checkpoints are included in the repository under the `models/` directory.
 
-```text
-models/
-├── best_model.pth
-└── pneumonia_cnn_weighted.pth
-```
+- `models/best_model.pth`: ResNet18 model trained for six-label ChestMNIST classification.
+- `models/pneumonia_cnn_weighted.pth`: Custom CNN trained for binary PneumoniaMNIST classification.
 
-The checkpoint files are not included in the Git repository because model weights can be large. You must obtain the trained checkpoints separately and place them in this directory before using the corresponding model in the app.
+No additional model download is required. The application loads the checkpoints directly from the `models/` directory.
 
 ### 5. Run the app
 
