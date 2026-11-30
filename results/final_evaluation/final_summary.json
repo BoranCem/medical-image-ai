@@ -1,0 +1,8 @@
+{
+    "Macro AUROC": 0.8282732426914361,
+    "Macro mAP": 0.3426849741130072,
+    "Micro F1 (Default)": 0.3945395879870936,
+    "Macro F1 (Default)": 0.3881109427583302,
+    "Micro F1 (Optimized)": 0.41629526462395544,
+    "Macro F1 (Optimized)": 0.4078133106067829
+}
